@@ -1,0 +1,21 @@
+## Anonymous user
+
+- Visits the home page, views the most popular (queens/seasons/episodes) by (likes/comments) on the home screen. 
+- View a users profile, and that users chosen rosters (privacy settings for individual users?)
+- Search for a queen/season/episode
+- View a queen/season/episode and its number of likes and all comments. 
+
+## Authenticated User
+
+- All the above and ...
+- Login
+- Edit their own rosters, like other rosters and (episodes/queens/seasons)
+- Comment on other (rosters/users/episodes/queens/seasons)
+- Update their own bio, password, profile picture, etc
+- (maybe in V2) suggest edits to queens/episodes/seasons
+
+### Admin
+
+- All the above and ..
+- Delete comments/users/episodes/queens/seasons
+- (maybe in V2) accept edits to queens/episodes/seasons?
