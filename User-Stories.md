@@ -18,7 +18,8 @@ This page contains user stories for the three different users types, one being a
 
 ### Verified User
 
-- see their verification status
+- All the above and ...
+- see/edit their verification status
 
 ### Admin
 
