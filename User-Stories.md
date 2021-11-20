@@ -1,3 +1,5 @@
+This page contains user stories for the three different users types, one being anonymous users and the other two being types of authenticated users.
+
 ## Anonymous user
 
 - Visits the home page, views the most popular (queens/seasons/episodes) by (likes/comments) on the home screen. 
