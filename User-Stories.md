@@ -16,6 +16,10 @@ This page contains user stories for the three different users types, one being a
 - Update their own bio, password, profile picture, etc
 - (maybe in V2) suggest edits to queens/episodes/seasons
 
+### Verified User
+
+- see their verification status
+
 ### Admin
 
 - All the above and ..
