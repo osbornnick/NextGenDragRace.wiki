@@ -4,11 +4,12 @@ View the UML for our data model:
 
 Home page design: 
 
-[Canva_design](https://imgur.com/a/vxYu0od)
+![Canva Design](https://imgur.com/a/vxYu0od)
+
 
 Logo samples:
-[Logo Mockup 1](https://imgur.com/a/Ba3KO1h)
-[Logo Mockup 2](https://imgur.com/a/OtahSrU)
+![Logo Mockup 1](https://imgur.com/a/Ba3KO1h)
+![Logo Mockup 2](https://imgur.com/a/OtahSrU)
 
 Figma design: "Compare queens" w/ data (on hold) 
-![Compare_queens](https://i.imgur.com/jiZuV4L.png)
+![Compare_queens](https://i.imgur.com/jiZuV4L.png) 
