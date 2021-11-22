@@ -4,7 +4,7 @@ View the UML for our data model:
 
 Home page design: 
 
-![Canva Design](https://imgur.com/a/vxYu0od)
+![Canva Design](https://i.imgur.com/RhGctZj.png)
 
 
 Logo samples:
