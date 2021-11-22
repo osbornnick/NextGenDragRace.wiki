@@ -7,7 +7,7 @@ Home page design:  <br>
 ![Canva Design](https://i.imgur.com/RhGctZj.png)
 
 
-Logo samples:
+Logo samples: <br>
 ![Logo Mockup 1](https://i.imgur.com/7KBCxFi.png)
 
 Figma design: "Compare queens" w/ data (on hold) 
