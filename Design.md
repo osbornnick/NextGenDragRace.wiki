@@ -8,8 +8,7 @@ Home page design:
 
 
 Logo samples:
-![Logo Mockup 1](https://imgur.com/a/Ba3KO1h)
-![Logo Mockup 2](https://imgur.com/a/OtahSrU)
+![Logo Mockup 1](https://i.imgur.com/7KBCxFi.png)
 
 Figma design: "Compare queens" w/ data (on hold) 
 ![Compare_queens](https://i.imgur.com/jiZuV4L.png) 
