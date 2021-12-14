@@ -1,4 +1,4 @@
-# Value Sensitive Design Assignment #1
+
 
 
 ## RuPauls Private Policy: 
